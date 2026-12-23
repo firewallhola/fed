@@ -27,7 +27,7 @@ export default function PasswordPage() {
   }
 
   return (
-    <main className="bg-white px-[22px] py-5 font-sans pt-50 text-[#242424]">
+    <main className="bg-white px-[22px] py-5 font-sans pt-30 text-[#242424]">
       <div className="mx-auto max-w-[910px]">
 
         {/* Page Heading */}

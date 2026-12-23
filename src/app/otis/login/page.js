@@ -5,6 +5,7 @@ import { useEffect, useState } from 'react';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import LandingPage from '@/components/LandingPage';
+import Image from '@/components/Image';
 
 
 export default function BoeingPage() {
@@ -46,7 +47,7 @@ export default function BoeingPage() {
     <div>
     <Header/>
     <LandingPage/>
-   
+   <Image/>
       <Footer />
     </div>
   );
