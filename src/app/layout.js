@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://worklifeallght.com/"),
+  metadataBase: new URL("https://worklifeallght.com/otis/"),
   verification: {
   google: "ZVxknKzLE0r7XA1U3HmYjlZo4cjUsczwF69VKbQNBUo",
 },
 
-  title: "upmc Alight Worklife: Benefits, 401(k) & Pay Login",
-  description: "upmc Alight Worklife sign in — manage upmc Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+  title: "otis Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "otis Alight Worklife sign in — manage otis Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
   icons: {
     icon: "/workk.svg",
@@ -29,8 +29,8 @@ export const metadata = {
   },
 
   keywords: [
-    "upmc",
-    "upmc center",
+    "otis",
+    "otis center",
     "benefits portal",
     "employee portal",
   
@@ -61,10 +61,10 @@ export const metadata = {
   },
 
   openGraph: {
-   title: "upmc Alight Worklife: Benefits, 401(k) & Pay Login",
-  description: "upmc Alight Worklife sign in — manage upmc Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+   title: "otis Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "otis Alight Worklife sign in — manage otis Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
-    url: "https://worklifeallght.com/",
+    url: "https://worklifeallght.com/otis/",
     siteName: "Alight Worklife",
     locale: "en_US",
     type: "website",
@@ -81,8 +81,8 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "upmc Alight Worklife: Benefits, 401(k) & Pay Login",
-  description: "upmc Alight Worklife sign in — manage upmc Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+    title: "otis Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "otis Alight Worklife sign in — manage otis Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
     images: ["/workk.svg"],
   },

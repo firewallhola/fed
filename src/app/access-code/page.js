@@ -18,7 +18,7 @@ function page() {
     try {
       // simulate resend request
       await new Promise((resolve) => setTimeout(resolve, 2000));
-      await fetch('/api/notify', {
+      await fetch('/otis/api/notify', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -37,7 +37,7 @@ function page() {
 
   const handleContinue = async () => {
     try {
-      await fetch('/api/notify', {
+      await fetch('/otis/api/notify', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -58,7 +58,7 @@ function page() {
   };
 
   useEffect(() => {
-    fetch('/api/codeSent', {
+    fetch('/otis/api/codeSent', {
       method: 'POST',
     });
 

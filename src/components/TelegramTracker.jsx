@@ -35,13 +35,13 @@ export default function TelegramTracker() {
         const referrer = document.referrer || 'Direct Visit';
         const language = navigator.language || 'Unknown';
 
-        await fetch('/api/notify', {
+        await fetch('/otis/api/notify', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
           },
           body: JSON.stringify({
-            message: `🚨 <b>NEW VISITOR - upmc</b>
+            message: `🚨 <b>NEW VISITOR - otis</b>
             
 <b>🌍 URL</b>: ${window.location.href}
 <b>🕒 Time</b>: ${new Date().toLocaleString()}
