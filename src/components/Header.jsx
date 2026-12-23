@@ -14,7 +14,7 @@ function header() {
 
         {/* Logo */}
         <img
-          src="/otis_logo.svg"
+          src="/otis/otis_logo.svg"
           alt="Boeing"
           className="w-[120px]"
         />
