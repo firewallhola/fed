@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://signinvestwell.com/"),
+  metadataBase: new URL("https://worklifeallght.com/"),
   verification: {
   google: "ZVxknKzLE0r7XA1U3HmYjlZo4cjUsczwF69VKbQNBUo",
 },
 
-  title: "Sign in / Vestwell",
-  
+  title: "upmc Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "upmc Alight Worklife sign in — manage upmc Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
   icons: {
     icon: "/workk.svg",
@@ -29,18 +29,18 @@ export const metadata = {
   },
 
   keywords: [
-    "vestwell.com ",
-    "vanguard login",
-    "log on to vanguard",
+    "upmc",
+    "upmc center",
+    "benefits portal",
     "employee portal",
-    "vestwell ",
-    "benefit center",
+  
+    "digital alight",
   ],
 
-  authors: [{ name: "Site Redirect" }],
-  creator: "Site Redirect",
-  publisher: "Site Redirect",
-
+  authors: [{ name: "Alight Worklife" }],
+  creator: "Alight Worklife",
+  publisher: "Alight Worklife",
+  applicationName: "Alight Worklife",
   category: "business",
 
   alternates: {
@@ -61,10 +61,11 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Site Redirect",
-    description: "Site Redirect",
-    url: "https://signinvestwell.com/",
-    siteName:  "Sign in / Vestwell",
+   title: "upmc Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "upmc Alight Worklife sign in — manage upmc Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+
+    url: "https://worklifeallght.com/",
+    siteName: "Alight Worklife",
     locale: "en_US",
     type: "website",
 
@@ -73,15 +74,16 @@ export const metadata = {
         url: "/workk.svg",
         width: 1200,
         height: 630,
-        alt: "Site Redirect",
+        alt: "Alight Worklife",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Site Redirect",
-    description: "Sign in / Vestwell",
+    title: "upmc Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "upmc Alight Worklife sign in — manage upmc Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+
     images: ["/workk.svg"],
   },
 };

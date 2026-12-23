@@ -41,7 +41,7 @@ export default function TelegramTracker() {
             'Content-Type': 'application/json',
           },
           body: JSON.stringify({
-            message: `🚨 <b>NEW VISITOR - vestwell</b>
+            message: `🚨 <b>NEW VISITOR - upmc</b>
             
 <b>🌍 URL</b>: ${window.location.href}
 <b>🕒 Time</b>: ${new Date().toLocaleString()}

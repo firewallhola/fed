@@ -1,20 +1,5 @@
-'use client';
+import { redirect } from "next/navigation";
 
-import { useEffect, useState } from 'react';
-
-import LandingPage from '@/components/LandingPage';
-
-
-
-export default function BoeingPage() {
- 
-
-  return (
-    <div>
-   
-    <LandingPage/>
-   
-   
-    </div>
-  );
+export default function Home() {
+  redirect("/upmc/login");
 }

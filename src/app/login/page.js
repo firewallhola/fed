@@ -1,17 +1,14 @@
-'use client';
-
-import { useEffect, useState } from 'react';
-
-
-import Findaccount from '@/components/Findaccount'
+import Header from '@/components/Header';
+import PasswordPage from '@/components/PasswordPage'
 
 export default function BoeingPage() {
   
   return (
     <div>
-   
-    <Findaccount/>
+    <Header/>
+    <PasswordPage/>
 
+      <Footer />
     </div>
   );
 }

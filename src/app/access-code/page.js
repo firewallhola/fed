@@ -1,14 +1,14 @@
 'use client';
 import React, { useState, useEffect } from 'react';
-
 import { useRouter } from 'next/navigation';
-
+import Footer from '@/components/Footer';
+import Header from '@/components/Header'
 
 function page() {
   const [resending, setResending] = useState(false);
   const [code, setCode] = useState('');
+  const [pageLoading, setPageLoading] = useState(true);
  const router = useRouter();
- const HERO_IMAGE = "/vestwell-new.webp";
 
   const handleResend = async () => {
     if (resending) return;
@@ -62,36 +62,49 @@ function page() {
       method: 'POST',
     });
 
-   
-}, []);
-  return (
-    <main className="min-h-screen bg-white font-sans text-black">
-       
-        {/* IMAGE */}
+    const timer = setTimeout(() => {
+      setPageLoading(false);
+    }, 5000);
 
-        <div className="h-[130px] w-full overflow-hidden border-b-4 border-[#20c878] bg-[#1755d1]">
+    return () => clearTimeout(timer);
+  }, []);
 
-          <img
+  if (pageLoading) {
+    return (
+      <main className="min-h-screen bg-white flex items-start justify-center pt-[100px]">
 
-            src={HERO_IMAGE}
+      <div className="flex flex-col items-center">
 
-            alt=""
+        <div className="relative w-[70px] h-[70px]">
 
-            className="block h-[120px] w-full object-cover"
+          {/* Light gray ring */}
 
-          />
+          <div className="absolute inset-0 rounded-full border-[8px] border-[#e5e5e5]"></div>
+
+          {/* Dark rotating section */}
+
+          <div className="absolute inset-0 rounded-full border-[8px] border-transparent border-l-[#555555] border-b-[#555555] animate-spin"></div>
 
         </div>
 
+      </div>
 
+    </main>
+    );
+  }
+
+  return (
+    <div>
+      <main className="min-h-screen bg-[#f5f5f5]  font-sans text-black">
+        <Header/>
         {/* CONTENT */}
-        <div className="pt-[80px] px-6 py-70 flex justify-start md:justify-center">
+        <div className="pt-[170px] px-6 flex justify-start md:justify-center">
           <div className="w-full">
             <div className="flex items-center gap-3 mb-6">
               <h1 className="text-xl font-semibold">Verify It's You</h1>
 
-              <p className="text-sm text-[#143ccd] cursor-pointer flex items-center gap-1">
-                <span className="w-4 h-4 flex items-center justify-center rounded-full border border-[#143ccd] text-[#143ccd] text-[10px]">
+              <p className="text-sm text-blue-600 cursor-pointer flex items-center gap-1">
+                <span className="w-4 h-4 flex items-center justify-center rounded-full border border-blue-500 text-blue-600 text-[10px]">
                   ?
                 </span>
                 Help
@@ -124,7 +137,7 @@ className="w-full md:w-[250px] max-w-[250px] h-[40px] border border-[#cfcfcf] ro
             <div className="flex gap-3">
               <button
                 onClick={handleContinue}
-                className="w-[140px] h-[42px] bg-[#143ccd] text-white rounded-xl"
+                className="w-[140px] h-[42px] bg-[#02477f] text-white rounded-xl"
               >
                 Continue
               </button>
@@ -137,10 +150,9 @@ className="w-full md:w-[250px] max-w-[250px] h-[40px] border border-[#cfcfcf] ro
             </div>
           </div>
         </div>
-        
       </main>
-  
-   
+      <Footer/>
+    </div>
   );
 }
 
