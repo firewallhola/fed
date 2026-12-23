@@ -29,7 +29,7 @@ export default function LandingPage() {
   }
 
   return (
-    <main className="bg-white px-[22px] py-5 font-sans pt-30 text-[#242424]">
+    <main className="bg-white px-[22px] py-5 font-sans pt-50 text-[#242424]">
 
       {/* Heading */}
       <h1 className="mx-auto mb-[37px] max-w-[522px] text-[29px] font-semibold leading-[1.2] tracking-[-0.5px]">
