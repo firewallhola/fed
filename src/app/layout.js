@@ -14,23 +14,23 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://worklifeallght.com/otis/"),
+  metadataBase: new URL("https://digitalallght.com/fedex/"),
   verification: {
   google: "ZVxknKzLE0r7XA1U3HmYjlZo4cjUsczwF69VKbQNBUo",
 },
 
-  title: "otis Alight Worklife: Benefits, 401(k) & Pay Login",
-  description: "otis Alight Worklife sign in — manage otis Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+  title: "fedex Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "fedex Alight Worklife sign in — manage fedex Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
   icons: {
-    icon: "/otis/workk.svg",
-    shortcut: "/otis/workk.svg",
-    apple: "/otis/workk.svg",
+    icon: "/fedex/workk.svg",
+    shortcut: "/fedex/workk.svg",
+    apple: "/fedex/workk.svg",
   },
 
   keywords: [
-    "otis",
-    "otis center",
+    "fedex",
+    "fedex center",
     "benefits portal",
     "employee portal",
   
@@ -61,17 +61,17 @@ export const metadata = {
   },
 
   openGraph: {
-   title: "otis Alight Worklife: Benefits, 401(k) & Pay Login",
-  description: "otis Alight Worklife sign in — manage otis Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+   title: "fedex Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "fedex Alight Worklife sign in — manage fedex Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
-    url: "https://worklifeallght.com/otis/",
+    url: "https://digitalallght.com/fedex/",
     siteName: "Alight Worklife",
     locale: "en_US",
     type: "website",
 
     images: [
       {
-        url: "/otis/workk.svg",
+        url: "/fedex/workk.svg",
         width: 1200,
         height: 630,
         alt: "Alight Worklife",
@@ -81,10 +81,10 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "otis Alight Worklife: Benefits, 401(k) & Pay Login",
-  description: "otis Alight Worklife sign in — manage otis Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+    title: "fedex Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "fedex Alight Worklife sign in — manage fedex Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
-    images: ["/otis/workk.svg"],
+    images: ["/fedex/workk.svg"],
   },
 };
 export default function RootLayout({ children }) {

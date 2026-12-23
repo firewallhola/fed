@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-   basePath: "/otis",
+   basePath: "/fedex",
 };
 
 export default nextConfig;

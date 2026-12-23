@@ -6,8 +6,8 @@ export default function Image() {
   const [currentImage, setCurrentImage] = useState(0);
 
   const images = [
-    '/otis/otis.jpg',
-    '/otis/otis.jpg',
+    '/fedex/fed.jpg',
+    '/fedex/fed.jpg',
   ];
 
   useEffect(() => {
